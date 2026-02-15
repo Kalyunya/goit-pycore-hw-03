@@ -54,7 +54,7 @@
 ## Формат здачі
 
 - Репозиторій: `goit-pycore-hw-03`
-- Посилання на GitHub
+- Посилання на GitHub: https://github.com/Kalyunya/goit-pycore-hw-03
 - Архів `.zip` з файлами проєкту
 
 
